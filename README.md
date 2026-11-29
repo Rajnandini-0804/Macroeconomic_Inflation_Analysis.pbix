@@ -1,4 +1,4 @@
-# Macroeconomic_Inflation_Analysis.pbix
+
 # Macroeconomic Inflation Analysis | G20, EU5 & ASEAN6
 
 ## Project Overview
